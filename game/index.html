@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinlight Atlas — a spot-the-difference game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #17122a;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.6);
+  }
+  @media (max-height: 740px) { p { display: none; } }
+  p {
+    color: rgba(255,240,214,0.72); text-align: center;
+    font-size: 14px; margin: 10px 16px 16px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p>Twinlight Atlas — click a change in either picture. Keyboard: arrows aim, Enter marks,
+     Tab switches picture, H hint, P pause, R restart, M mute. Plays fully offline.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
